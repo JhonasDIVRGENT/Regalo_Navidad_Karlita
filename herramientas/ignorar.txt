@@ -1,0 +1,10 @@
+# Archivos de FotosKarla/ que NO deben salir en la web (uno por línea).
+# Las líneas que empiezan con # son comentarios.
+
+# Cartas de Karla: son privadas y se leen completas
+IMG_6356.HEIC
+IMG_6357.JPG.jpeg
+
+# Repetidas (se usa la otra versión)
+IMG_6976.JPG.jpeg
+IMG_6977.JPEG

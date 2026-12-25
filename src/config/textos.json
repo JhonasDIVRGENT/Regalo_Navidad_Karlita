@@ -1,0 +1,60 @@
+{
+  "nombre": "Karlita ",
+  "temporada": "Feliz Navidad ",
+  "cuenta": {
+    "titulo": "Para ti,",
+    "mensaje": "Guardé un poquito de nuestra historia en esta esfera de nieve.",
+    "espera": "Tu regalo se abre a medianoche"
+  },
+  "bienvenida": {
+    "titulo": "Feliz Navidad,",
+    "mensaje": "Hice un árbol para ti con los momentos que más me gusta recordar contigo.",
+    "boton": "Abrir mi regalo"
+  },
+  "frases": [
+    "Karlita, mi amor",
+    "Cada recuerdo contigo",
+    "es una luz en mi vida",
+    "Feliz Navidad"
+  ],
+  "dedicatoria": {
+    "titulo": "Para ti, Karlita",
+    "parrafos": [
+      "Se que ahorita las cosas esta complicadas , pero queria darte algo que siento por navidad TE AMO DEMASIADO , solo me nace decirte eso que te amo muchisimo.",
+      "Mientras hacía este árbol volvi a vivir muchas cosas , me da pena que no haya recuperado nuestras primeras imagenes , deseo atesorar todos nuestro momentos juntos.",
+      "Dejé unas cuantas esferas vacías para mas recuerdos juntos "
+    ],
+    "firma": "Te amo. Feliz Navidad. "
+  },
+  "futuro": [
+    "Esta la guardé para el próximo atardecer que nos encuentre juntos.",
+    "Aquí va una foto de un lugar que todavía no conocemos.",
+    "Reservada para una de esas risas que nos dejan sin aire.",
+    "Un día cualquiera, una foto improvisada y tú. Con eso me basta.",
+    "Para cuando volvamos al mar y se nos haga tarde otra vez.",
+    "La próxima vez que nos estorben las gorras, quiero otra foto.",
+    "Aquí quiero guardar una aventura que aún no hemos planeado.",
+    "Para la próxima Navidad, cuando volvamos a mirar este árbol."
+  ],
+  "bolaVacia": {
+    "titulo": "Un recuerdo por vivir",
+    "mensaje": "Esta esfera nos espera."
+  },
+  "secreto": {
+    "titulo": "Una última cosa…",
+    "mensaje": "Ya viste todos mis recuerdos favoritos. Ahora quiero pedirte algo. La próxima foto de este árbol, ¿nos la tomamos juntos?"
+  },
+  "album": {
+    "titulo": "Nuestro álbum"
+  },
+  "propositos": {
+    "titulo": "Deseos para 2027",
+    "etiqueta": "Nuevo deseo",
+    "ejemplo": "Viajar juntos a…",
+    "boton": "Agregar",
+    "vacio": "¿Qué te gustaría que hagamos juntos?",
+    
+    "sinEspacio": "Al cerrar la página se perderán los cambios."
+  },
+  "ayuda": "Gira el árbol y toca una esfera o la estrella."
+}

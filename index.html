@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#040e20">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>Para Karlita · Navidad 2026</title>
+  <link rel="icon" href="/estrella.svg">
+  <link rel="preload" as="image" href="/noche.webp">
+  <link rel="stylesheet" href="/src/ui/estilo.css">
+</head>
+<body>
+  <main>
+    <canvas id="escena" aria-label="Árbol de recuerdos en 3D" hidden></canvas>
+    <section id="portada">
+      <div id="paisaje"></div>
+      <canvas id="cielo" aria-hidden="true"></canvas>
+      <div class="saludo">
+        <div class="adorno"><span>✦</span></div>
+        <h1><span id="encabezado"></span><em id="nombre"></em></h1>
+        <p id="introduccion"></p>
+        <div id="cuenta" hidden>
+          <div id="reloj" role="timer"></div>
+          <div class="aviso"><i data-icon="lock"></i><span id="espera"></span></div>
+        </div>
+        <button class="oro" id="abrir" hidden><i data-icon="gift"></i><span></span></button>
+        <p id="estado" role="status"></p>
+      </div>
+    </section>
+    <header>
+      <button id="inicio" aria-label="Volver a la portada" disabled><i data-icon="snow"></i><span></span></button>
+      <button id="sonido" class="circulo"></button>
+    </header>
+    <div id="animacion" hidden>
+      <span class="lector" aria-live="polite" id="frase"></span>
+      <button class="vidrio" id="saltar">Saltar <i data-icon="skip"></i></button>
+    </div>
+    <div id="explorar" hidden>
+      <div id="ayuda"></div>
+      <nav aria-label="Explorar el regalo">
+        <button id="dispersar"><i data-icon="orbit"></i><span>Dispersar</span></button>
+        <button id="album"><i data-icon="images"></i>Álbum</button>
+        <button id="carta"><i data-icon="mail"></i>Carta</button>
+        <button id="deseos"><i data-icon="heart"></i>Deseos</button>
+      </nav>
+    </div>
+    <section id="constelacion" aria-label="Recuerdos flotantes" hidden></section>
+  </main>
+  <dialog aria-labelledby="titulo">
+    <button id="cerrar" class="circulo" aria-label="Cerrar"><i data-icon="close"></i></button>
+    <div id="contenido"></div>
+  </dialog>
+  <noscript>Activa JavaScript para abrir tu regalo.</noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

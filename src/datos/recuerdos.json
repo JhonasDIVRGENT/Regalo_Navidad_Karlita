@@ -1,0 +1,352 @@
+[
+  {
+    "id": "gemini-generated-image-1a598cbb583947b9",
+    "tipo": "foto",
+    "titulo": "Mi Rockerita ",
+    "mensaje": "Hasta dibujada te ves preciosa.",
+    "fecha": null,
+    "foco": [
+      0.5,
+      0.4
+    ],
+    "zoom": 1.35
+  },
+  {
+    "id": "img-6690",
+    "tipo": "foto",
+    "titulo": "Tu peluche ",
+    "mensaje": "Callateeeeeeee.",
+    "fecha": "2026-12-09",
+    "foco": [
+      0.5,
+      0.4
+    ],
+    "zoom": 1.3
+  },
+  {
+    "id": "img-6755",
+    "tipo": "foto",
+    "titulo": "Misión cumplida",
+    "mensaje": "El osito que me regalaste cuando hize la titulación. Gracias por creer en mí.",
+    "fecha": "2026-12-13",
+    "foco": [
+      0.52,
+      0.36
+    ],
+    "zoom": 1.25
+  },
+  {
+    "id": "img-6765",
+    "tipo": "foto",
+    "titulo": "Sol y tu sonrisa",
+    "mensaje": "Con esa sonrisa, la tarde ya estaba completa.",
+    "fecha": null,
+    "foco": [
+      0.47,
+      0.42
+    ],
+    "zoom": 1.35
+  },
+  {
+    "id": "img-6766",
+    "tipo": "foto",
+    "titulo": "Atardecer en el mar",
+    "mensaje": "El cielo se lució, pero yo te miraba a ti.",
+    "fecha": null,
+    "foco": [
+      0.46,
+      0.38
+    ],
+    "zoom": 1.3
+  },
+  {
+    "id": "img-6767",
+    "tipo": "foto",
+    "titulo": "Nuestra selfie dorada",
+    "mensaje": "Una luz bonita, y la otra eras tú.",
+    "fecha": null,
+    "foco": [
+      0.46,
+      0.42
+    ],
+    "zoom": 1.3
+  },
+  {
+    "id": "img-6768",
+    "tipo": "foto",
+    "titulo": "Cuando cayó el sol",
+    "mensaje": "Se fue la luz y nos quedamos los dos.",
+    "fecha": null,
+    "foco": [
+      0.36,
+      0.36
+    ],
+    "zoom": 1.3
+  },
+  {
+    "id": "img-6774",
+    "tipo": "foto",
+    "titulo": "Paseo de diciembre",
+    "mensaje": "Un día cualquiera que se volvió favorito.",
+    "fecha": "2026-12-13",
+    "foco": [
+      0.45,
+      0.45
+    ],
+    "zoom": 1.15
+  },
+  {
+    "id": "img-6775",
+    "tipo": "foto",
+    "titulo": "1 beso de los miles que nos dimos",
+    "mensaje": "Te acuerdas nuestro primer beso.",
+    "fecha": "2026-12-13",
+    "foco": [
+      0.52,
+      0.46
+    ],
+    "zoom": 1.2
+  },
+  {
+    "id": "img-6776",
+    "tipo": "video",
+    "titulo": "Pensates era foto",
+    "mensaje": " Dale play.",
+    "fecha": "2026-12-13",
+    "foco": [
+      0.5,
+      0.44
+    ],
+    "zoom": 1.1
+  },
+  {
+    "id": "img-6781",
+    "tipo": "foto",
+    "titulo": "En la granjita",
+    "mensaje": "Eres perfecta.",
+    "fecha": "2026-12-13",
+    "foco": [
+      0.43,
+      0.3
+    ],
+    "zoom": 1.9
+  },
+  {
+    "id": "img-6784",
+    "tipo": "foto",
+    "titulo": "Mi vista favorita",
+    "mensaje": "Podría mirarte ahí toda la tarde.",
+    "fecha": "2026-12-13",
+    "foco": [
+      0.36,
+      0.3
+    ],
+    "zoom": 1.7
+  },
+  {
+    "id": "img-6786",
+    "tipo": "video",
+    "titulo": "Tu pelo al viento",
+    "mensaje": "Hasta de espaldas te reconozco.",
+    "fecha": "2026-12-13",
+    "foco": [
+      0.5,
+      0.42
+    ],
+    "zoom": 1
+  },
+  {
+    "id": "img-6787",
+    "tipo": "foto",
+    "titulo": "El árbol de la plaza Lima",
+    "mensaje": "el sol nos mataba ",
+    "fecha": "2026-12-13",
+    "foco": [
+      0.55,
+      0.47
+    ],
+    "zoom": 1
+  },
+  {
+    "id": "img-6793",
+    "tipo": "foto",
+    "titulo": "Navidad en la plaza",
+    "mensaje": "Tú, yo y un árbol gigante de testigo.",
+    "fecha": "2026-12-13",
+    "foco": [
+      0.62,
+      0.44
+    ],
+    "zoom": 1
+  },
+  {
+    "id": "img-6794",
+    "tipo": "video",
+    "titulo": "Esa sonrisa",
+    "mensaje": "La pondría en pausa para siempre.",
+    "fecha": "2026-12-13",
+    "foco": [
+      0.5,
+      0.36
+    ],
+    "zoom": 1.2
+  },
+  {
+    "id": "img-6799",
+    "tipo": "foto",
+    "titulo": "La delincuente",
+    "mensaje": "No sé cómo lo haces, pero siempre sales linda.",
+    "fecha": "2026-12-13",
+    "foco": [
+      0.47,
+      0.34
+    ],
+    "zoom": 1.5
+  },
+  {
+    "id": "img-6803",
+    "tipo": "video",
+    "titulo": "La ultima vez que te vi",
+    "mensaje": "No me queria ir ",
+    "fecha": "2026-12-13",
+    "foco": [
+      0.6,
+      0.25
+    ],
+    "zoom": 1.5
+  },
+  {
+    "id": "img-6807",
+    "tipo": "foto",
+    "titulo": "Cuatro fotos, mil risas",
+    "mensaje": "alto en ia",
+    "fecha": null,
+    "foco": [
+      0.6,
+      0.3
+    ],
+    "zoom": 1.15
+  },
+  {
+    "id": "img-6808",
+    "tipo": "foto",
+    "titulo": "Mi favorita",
+    "mensaje": "Te adoro mi niña hermosa.",
+    "fecha": null,
+    "foco": [
+      0.56,
+      0.5
+    ],
+    "zoom": 1.15
+  },
+  {
+    "id": "img-6809",
+    "tipo": "foto",
+    "titulo": "Karlita y yo, tejidos",
+    "mensaje": "Hasta en versión muñequitos hacemos buena pareja.",
+    "fecha": null,
+    "foco": [
+      0.5,
+      0.62
+    ],
+    "zoom": 1.1
+  },
+  {
+    "id": "img-6810",
+    "tipo": "foto",
+    "titulo": "Luz de tarde",
+    "mensaje": "Te queda bien hasta el último rayo del día.",
+    "fecha": null,
+    "foco": [
+      0.52,
+      0.34
+    ],
+    "zoom": 1.1
+  },
+  {
+    "id": "img-6811",
+    "tipo": "foto",
+    "titulo": "El cielo de esa tarde",
+    "mensaje": "quiero volver a ese momento ",
+    "fecha": null,
+    "foco": [
+      0.58,
+      0.46
+    ],
+    "zoom": 1.05
+  },
+  {
+    "id": "img-6812",
+    "tipo": "foto",
+    "titulo": "Beso al atardecer",
+    "mensaje": "De mis favoritas. Ya sabes por qué.",
+    "fecha": null,
+    "foco": [
+      0.45,
+      0.58
+    ],
+    "zoom": 1.2
+  },
+  {
+    "id": "img-6874",
+    "tipo": "foto",
+    "titulo": "Nuestro Gengar",
+    "mensaje": "Lo repare.",
+    "fecha": "2026-12-17",
+    "foco": [
+      0.5,
+      0.52
+    ],
+    "zoom": 1.1
+  },
+  {
+    "id": "img-6978",
+    "tipo": "foto",
+    "titulo": "Intentando ser romanticos",
+    "mensaje": "Antes de mojarnos jajajaja",
+    "fecha": null,
+    "foco": [
+      0.45,
+      0.4
+    ],
+    "zoom": 1.3
+  },
+  {
+    "id": "img-7054",
+    "tipo": "video",
+    "titulo": "Solo tú",
+    "mensaje": "Un segundo tuyo que quise guardar.",
+    "fecha": null,
+    "foco": [
+      0.62,
+      0.45
+    ],
+    "zoom": 1
+  },
+  {
+    "id": "carta-karlita-1",
+    "tipo": "foto",
+    "titulo": "Tu carta · 1 de 2",
+    "mensaje": "",
+    "fecha": null,
+    "foco": [
+      0.5,
+      0.3
+    ],
+    "zoom": 1,
+    "lectura": true
+  },
+  {
+    "id": "carta-karlita-2",
+    "tipo": "foto",
+    "titulo": "Tu carta · 2 de 2",
+    "mensaje": "",
+    "fecha": null,
+    "foco": [
+      0.5,
+      0.41
+    ],
+    "zoom": 1,
+    "lectura": true
+  }
+]

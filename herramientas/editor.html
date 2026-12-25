@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editar mi regalo</title>
+<link rel="icon" href="/estrella.svg">
+<style>
+*{box-sizing:border-box}
+body{font:16px/1.45 system-ui;background:#09182a;color:#fbf7ed;margin:0 auto;max-width:850px;padding:20px}
+h1,h2{color:#ffdb97;font-family:Georgia,serif;font-weight:400}
+a{color:#ffdb97}
+nav{position:sticky;top:0;background:#09182af5;padding:14px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid #ffffff24}
+button{font:inherit;background:#15334d;color:white;border:none;border-radius:22px;padding:9px 18px;cursor:pointer}
+button[aria-pressed=true]{outline:1px solid #ffdb97}
+button:last-of-type{background:#ffdb97;color:#09182a;margin-left:auto;font-weight:bold}
+section{display:flex;gap:20px;padding:24px 0;border-bottom:1px solid #ffffff24}
+article{flex:1;min-width:0}
+img{width:24%;aspect-ratio:1;height:auto;align-self:center;object-fit:contain}
+input,textarea{font:inherit;color:white;background:#10253c;border:1px solid #526786;border-radius:9px;display:block;width:100%;padding:10px;margin:6px 0 15px}
+textarea{resize:vertical}
+label,small{font-size:14px;color:#b0c7e0}
+output{font-size:14px;width:100%}
+@media(max-width:540px){section{display:block}img{width:130px}button{padding:8px 10px}}
+</style>
+<h1>Editar mi regalo</h1>
+<p>Los cambios se guardan en este equipo. <a href="/?ver=karlita" target="_blank" rel="noopener">Ver el regalo ↗</a></p>
+<nav><button id="textos">Mensajes</button><button id="recuerdos">Fotos y videos</button><button id="guardar">Guardar</button><output role="status"></output></nav>
+<main></main>
+<script type="module">
+const panel = document.querySelector('main');
+const estado = document.querySelector('output');
+const guardar = document.querySelector('#guardar');
+const nombres = {
+  nombre:'Nombre',temporada:'Cabecera',cuenta:'Antes de medianoche',bienvenida:'Saludo de Navidad',
+  frases:'Frases de luz',dedicatoria:'Carta de la estrella',futuro:'Esferas vacías',
+  bolaVacia:'Título y mensaje de reserva',secreto:'Sorpresa del álbum',album:'Álbum',
+  propositos:'Deseos',ayuda:'Instrucciones',parrafos:'Párrafo',titulo:'Título',mensaje:'Mensaje',
+  espera:'Espera',boton:'Botón',firma:'Firma',etiqueta:'Etiqueta',ejemplo:'Ejemplo',vacio:'Lista vacía',
+  nota:'Nota',sinEspacio:'Aviso de almacenamiento'
+};
+let actual, datos, anterior, sucio = false;
+function crear(tipo, padre, texto = '') {
+  const nodo = document.createElement(tipo);
+  nodo.textContent = texto;
+  padre.append(nodo);
+  return nodo;
+}
+function campo(padre, objeto, llave, etiqueta) {
+  const label = crear('label',padre,etiqueta);
+  const valor = objeto[llave];
+  const largo = valor.length > 45 || llave === 'mensaje';
+  const input = crear(largo?'textarea':'input',label);
+  if (largo) input.rows = Math.max(3,Math.ceil(valor.length/70));
+  input.value = valor;
+  input.oninput = () => {
+    objeto[llave] = input.value;
+    sucio = true;
+    estado.textContent = 'Hay cambios sin guardar.';
+  };
+}
+function grupo(padre, objeto, prefijo='') {
+  for (const [llave,valor] of Object.entries(objeto)) {
+    const nombre = nombres[llave] || prefijo+' '+(Number(llave)+1);
+    if (typeof valor === 'string') campo(padre,objeto,llave,nombre);
+    else {
+      crear('h2',padre,nombre);
+      grupo(padre,valor,nombre);
+    }
+  }
+}
+async function abrir(seccion) {
+  if (sucio && !confirm('¿Descartar tus cambios sin guardar?')) return;
+  const respuesta = await fetch('/editar/'+seccion);
+  if (!respuesta.ok) { estado.textContent = await respuesta.text(); return; }
+  anterior = await respuesta.json();
+  datos = structuredClone(anterior);
+  actual = seccion;
+  sucio = false;
+  panel.replaceChildren();
+  for (const id of ['textos','recuerdos']) document.getElementById(id).setAttribute('aria-pressed',String(id===actual));
+  if (actual==='textos') grupo(panel,datos);
+  else for (const r of datos) {
+    const fila = crear('section',panel);
+    const imagen = crear('img',fila);
+    imagen.src = '/recuerdos/'+r.id+'.webp';
+    imagen.alt = r.titulo;
+    const campos = crear('article',fila);
+    crear('small',campos,r.tipo.toUpperCase()+' · '+r.id);
+    crear('br',campos);
+    campo(campos,r,'titulo','Título');
+    campo(campos,r,'mensaje','Mensaje');
+  }
+  estado.textContent = actual==='textos'?'Cada frase aparece en el orden de esta lista.':'Para cambiar una imagen, reemplaza su original en FotosKarla y ejecuta npm run fotos.';
+  window.scrollTo(0,0);
+}
+guardar.onclick = async () => {
+  if (!sucio) return;
+  const nuevo = structuredClone(datos);
+  guardar.disabled = true;
+  try {
+    const r = await fetch('/editar/'+actual,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({anterior,nuevo})});
+    if (!r.ok) { estado.textContent = await r.text(); return; }
+    anterior = nuevo;
+    sucio = JSON.stringify(datos)!==JSON.stringify(anterior);
+    estado.textContent = sucio?'Hay cambios sin guardar.':'Guardado. Ya puedes revisar el regalo.';
+  } catch { estado.textContent = 'Se perdió la conexión con el servidor local.'; }
+  finally { guardar.disabled = false; }
+};
+for (const id of ['textos','recuerdos']) document.getElementById(id).onclick = () => abrir(id);
+window.onbeforeunload = e => { if (sucio) { e.preventDefault(); e.returnValue = true; } };
+await abrir('textos');
+</script>
+</html>

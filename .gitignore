@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.netlify/
+.entorno/
+__pycache__/
+*.log
+.claude/
+.playwright-mcp/
+.playwright-cli/
+
+# Originales del iPhone: pesan mucho, traen ubicación GPS e incluyen las cartas.
+# A GitHub solo suben las copias limpias de public/recuerdos/
+FotosKarla/
+
+output/
